@@ -5,8 +5,8 @@ Webアプリを作ったり、機械学習で画像や手書きの数字を認�
 ### Tech Stack
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=python,ruby,rails,js,ts,react,vue,docker,git,linux&amp;theme=dark">
-  <img src="https://skillicons.dev/icons?i=python,ruby,rails,js,ts,react,vue,docker,git,linux&amp;theme=light" alt="Python, Ruby, Rails, JavaScript, TypeScript, React, Vue, Docker, Git, Linux">
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=python%2Cruby%2Crails%2Cjs%2Cts%2Creact%2Cvue%2Cdocker%2Cgit%2Clinux&amp;theme=dark">
+  <img src="https://skillicons.dev/icons?i=python%2Cruby%2Crails%2Cjs%2Cts%2Creact%2Cvue%2Cdocker%2Cgit%2Clinux&amp;theme=light" alt="Python, Ruby, Rails, JavaScript, TypeScript, React, Vue, Docker, Git, Linux">
 </picture>
 
 ### GitHub Stats
